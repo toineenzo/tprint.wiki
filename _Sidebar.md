@@ -1,9 +1,9 @@
 # Pages
 
 - [Home](Home)
-- [Getting Started](Getting-Started)
 - [API](API)
 - [Automation](Automation)
+- [Getting Started](Getting-Started)
 - [Printing](Printing)
 - [Settings](Settings)
 - [Troubleshooting](Troubleshooting)
